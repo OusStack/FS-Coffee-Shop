@@ -2,7 +2,7 @@ astroid==2.2.5
 cffi==1.13.2
 Click==7.0
 cryptography==39.0.1
-ecdsa==0.13.3
+ecdsa==0.19.2
 entrypoints==0.3
 flake8==3.7.9
 flake8-docstrings==1.5.0
